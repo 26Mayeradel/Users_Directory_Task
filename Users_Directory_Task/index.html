@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Users Directory</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <header class="header">
+            <div>
+                <h1>Users Directory</h1>
+                <p>Find and view user information</p>
+            </div>
+            <button id="reloadBtn" class="reload-btn">Reload Users</button>
+        </header>
+
+        <section class="toolbar">
+            <input type="text" id="searchInput" placeholder="Search by name...">
+            <p id="userCount">Total users: 0</p>
+        </section>
+
+        <p id="message" class="message">Loading users...</p>
+        <section id="usersContainer" class="users-grid"></section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
